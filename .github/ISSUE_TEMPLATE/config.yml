@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security issue
+    url: https://github.com/delminio-dev/delminio-client/blob/main/SECURITY.md
+    about: "Not here, please. Write to security@delminio.com, as SECURITY.md says."
+  - name: Ideas and questions for the community
+    url: https://github.com/delminio-dev/delminio-client/discussions
+    about: "Discussions, with Q&A and Ideas."

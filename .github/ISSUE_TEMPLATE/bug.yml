@@ -1,0 +1,47 @@
+name: Bug
+description: Something in Delminio doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "A security issue doesn't go here: write to security@delminio.com, as SECURITY.md says."
+  - type: input
+    id: versione
+    attributes:
+      label: Delminio version
+      description: In Settings, in the licence card.
+      placeholder: "2.26.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: cli
+    attributes:
+      label: Agent CLI
+      options:
+        - Claude Code
+        - Codex
+        - Qwen Code
+        - OpenCode
+        - Other, or none
+    validations:
+      required: true
+  - type: input
+    id: sistema
+    attributes:
+      label: System
+      placeholder: "Ubuntu 24.04, macOS 15, Windows 11 with WSL…"
+    validations:
+      required: true
+  - type: textarea
+    id: successo
+    attributes:
+      label: What happened
+      description: The steps, and what you saw. Leave out keys, tokens and passwords.
+    validations:
+      required: true
+  - type: textarea
+    id: atteso
+    attributes:
+      label: What you expected
+    validations:
+      required: true
