@@ -1,4 +1,4 @@
-<!-- Made from the delminio-client README (de97a53) by delminio-infra casa/codice_profilo.py at every release: change the README, not this file. -->
+<!-- Made from the delminio-client README (ac6d4ec) by delminio-infra casa/codice_profilo.py at every release: change the README, not this file. -->
 <p align="center">
   <a href="https://delminio.com/en"><img src="https://raw.githubusercontent.com/delminio-dev/delminio-client/main/docs/readme/logo.svg" alt="Delminio" height="72"></a>
 </p>
@@ -10,7 +10,7 @@
 <p align="center">Persistent memory and rules for Claude Code, Codex, Qwen Code and OpenCode.<br>Every session picks up where the last one stopped, and stops where you tell it to.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-2.28.4-1f2937" alt="version 2.28.4">
+  <img src="https://img.shields.io/badge/version-2.28.5-1f2937" alt="version 2.28.5">
   <img src="https://img.shields.io/badge/releases-signed-15803d" alt="signed releases">
   <img src="https://img.shields.io/badge/licence-source--available-6b7280" alt="source-available licence">
   <img src="https://img.shields.io/badge/cloud-hosted%20in%20the%20EU-1d4ed8" alt="cloud hosted in the EU">
