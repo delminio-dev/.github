@@ -4,7 +4,7 @@ labels: [question]
 body:
   - type: markdown
     attributes:
-      value: "The docs are at [delminio.com/en/guide](https://delminio.com/en/guide). For an open discussion, Discussions are the better place."
+      value: "We answer within two working days. The docs are at [delminio.com/en/guide](https://delminio.com/en/guide). For an open discussion, Discussions are the better place."
   - type: textarea
     id: domanda
     attributes:
