@@ -1,4 +1,4 @@
-<!-- Made from the delminio-client README (d3281d2) by delminio-infra casa/codice_profilo.py at every release: change the README, not this file. -->
+<!-- Made from the delminio-client README (04dd5aa) by delminio-infra casa/codice_profilo.py at every release: change the README, not this file. -->
 <p align="center">
   <a href="https://delminio.com/en"><img src="https://raw.githubusercontent.com/delminio-dev/delminio-client/main/docs/readme/logo.svg" alt="Delminio" height="72"></a>
 </p>
@@ -10,7 +10,7 @@
 <p align="center">Shared memory and rules for Claude Code, Codex, Qwen Code and OpenCode.<br>Every session picks up where the last one stopped, and stops where you tell it to.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-2.28.2-1f2937" alt="version 2.28.2">
+  <img src="https://img.shields.io/badge/version-2.28.3-1f2937" alt="version 2.28.3">
   <img src="https://img.shields.io/badge/releases-signed-15803d" alt="signed releases">
   <img src="https://img.shields.io/badge/licence-source--available-6b7280" alt="source-available licence">
   <img src="https://img.shields.io/badge/cloud-hosted%20in%20the%20EU-1d4ed8" alt="cloud hosted in the EU">
@@ -43,6 +43,6 @@ Delminio is in closed beta, by invitation, and free for the whole beta. [Ask for
 - **One space per client**, and the folder decides which. [→](https://github.com/delminio-dev/delminio-client#one-client-one-space)
 - **The client is public and signed** with a key that isn't on our server. [→](https://github.com/delminio-dev/delminio-client#read-it-before-you-run-it)
 
-[Docs](https://delminio.com/en/guide) · [Your data](https://delminio.com/en/guide/your-data) · [Security](https://delminio.com/en/security) · [For teams](https://delminio.com/en/teams) · [Changelog](https://github.com/delminio-dev/delminio-client/blob/main/CHANGELOG.md) · [Licence](https://github.com/delminio-dev/delminio-client/blob/main/LICENCE)
+[Docs](https://delminio.com/en/guide) · [Your data](https://delminio.com/en/guide/your-data) · [Security](https://delminio.com/en/security) · [For teams](https://delminio.com/en/teams) · [Changelog](https://github.com/delminio-dev/delminio-client/blob/main/CHANGELOG.md) · [Contributing](https://github.com/delminio-dev/.github/blob/main/CONTRIBUTING.md) · [Licence](https://github.com/delminio-dev/delminio-client/blob/main/LICENCE)
 
 In italiano: [delminio.com](https://delminio.com)
