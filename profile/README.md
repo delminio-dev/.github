@@ -1,4 +1,4 @@
-<!-- Made from the delminio-client README (69c4f8f) by delminio-infra casa/codice_profilo.py at every release: change the README, not this file. -->
+<!-- Made from the delminio-client README (1a9c400) by delminio-infra casa/codice_profilo.py at every release: change the README, not this file. -->
 <p align="center">
   <a href="https://delminio.com/en"><img src="https://raw.githubusercontent.com/delminio-dev/delminio-client/main/docs/readme/logo.svg" alt="Delminio" height="72"></a>
 </p>
@@ -29,7 +29,7 @@
   <a href="https://delminio.com/en"><img src="https://raw.githubusercontent.com/delminio-dev/delminio-client/main/docs/readme/app.webp" alt="The Delminio app: two agents at work, Claude Code and Codex, and an exception request waiting for an answer. On the phone, the same request, ready to grant." width="900"></a>
 </p>
 
-Delminio is in closed beta, by invitation, and free for the whole beta. [Ask for an invitation](https://delminio.com/en#invite-card).
+Delminio is in open beta, free for the whole beta. [Create your space](https://delminio.com/en#invite-card).
 
 ## Highlights
 
