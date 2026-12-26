@@ -20,6 +20,7 @@ body:
       options:
         - Claude Code
         - Codex
+        - Grok Build
         - Qwen Code
         - OpenCode
         - Other, or none
