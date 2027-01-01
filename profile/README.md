@@ -1,4 +1,4 @@
-<!-- Made from the delminio-client README (d02bd87) by delminio-infra casa/codice_profilo.py at every release: change the README, not this file. -->
+<!-- Made from the delminio-client README (bc42cbf) by delminio-infra casa/codice_profilo.py at every release: change the README, not this file. -->
 <p align="center">
   <a href="https://delminio.com/en"><img src="https://raw.githubusercontent.com/delminio-dev/delminio-client/main/docs/readme/logo.svg" alt="Delminio" height="72"></a>
 </p>
